@@ -1,0 +1,84 @@
+/* src/pages/AccountSettings/AccountSettings.css */
+.account-settings-page {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.account-settings-header {
+  background-color: var(--color-white);
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.account-settings-header-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-text-dark);
+}
+
+.account-settings-body {
+  padding: 24px;
+  flex: 1;
+}
+
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.avatar-wrapper {
+  position: relative;
+  width: 70px;
+  height: 70px;
+  flex-shrink: 0;
+}
+
+.avatar-image {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: var(--color-border);
+}
+
+.camera-icon-btn {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--color-bg);
+  padding: 0;
+}
+
+.profile-name {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--color-text-dark);
+  margin-bottom: 4px;
+}
+
+.profile-email {
+  font-size: 14px;
+  color: var(--color-text-gray);
+}
+
+.profile-description {
+  font-size: 14px;
+  color: var(--color-text-dark);
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.dashed-divider {
+  border: none;
+  border-top: 1px dashed var(--color-border);
+}
